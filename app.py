@@ -200,29 +200,6 @@ if submitted:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # import requests
 # import streamlit as st
 
